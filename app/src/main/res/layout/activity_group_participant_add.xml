@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GroupParticipantAddActivity">
+<!--    <androidx.appcompat.widget.Toolbar-->
+<!--        android:id="@+id/toolbar"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="?android:attr/actionBarSize"-->
+<!--        android:background="@color/colorPrimary"-->
+<!--        >-->
+<!--        <RelativeLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content">-->
+<!--            <com.blogspot.atifsoftwares.circularimageview.CircularImageView-->
+<!--                android:id="@+id/groupIconTV"-->
+<!--                android:layout_width="35dp"-->
+<!--                android:layout_height="35dp"-->
+<!--                android:scaleType="centerCrop"-->
+<!--                android:layout_centerVertical="true"-->
+<!--                android:src="@drawable/ic_people"/>-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/groupTitleTV"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_centerInParent="true"-->
+
+<!--                android:layout_marginStart="10dp"-->
+<!--                android:layout_toEndOf="@+id/groupIconTV"-->
+
+<!--                android:text="Group Title"-->
+<!--                android:textColor="@color/colorAccent"-->
+<!--                android:textSize="18sp"-->
+<!--                android:textStyle="bold" />-->
+
+
+<!--        </RelativeLayout>-->
+<!--    </androidx.appcompat.widget.Toolbar>-->
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/app_bar_layout"></include>
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/usersRv"
+    android:layout_below="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:listitem="@layout/participant_add"
+    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+</RelativeLayout>

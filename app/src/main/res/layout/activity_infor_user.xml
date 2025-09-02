@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".InforUser">
+   <include
+      layout="@layout/app_bar_layout"
+       android:id="@+id/info_toolbar">
+   </include>
+   <com.blogspot.atifsoftwares.circularimageview.CircularImageView
+       android:id="@+id/set_profile_image"
+       android:layout_width="200dp"
+       android:layout_height="200dp"
+       android:layout_centerHorizontal="true"
+       android:layout_alignParentTop="true"
+       android:src="@drawable/profileicon"
+       android:layout_marginTop="90dp"
+       app:civ_border_color="#00BCD4"
+       app:civ_border_width="5dp" />
+   <TextView
+       android:id="@+id/get_user_name"
+       android:layout_width="match_parent"
+       android:layout_height="@dimen/_30sdp"
+       android:layout_marginTop="@dimen/_10sdp"
+       android:layout_below="@+id/set_profile_image"
+       android:inputType="textPersonName"
+       android:hint="Username"
+       android:textAlignment="center"
+       android:textColor="@color/primary_text"
+       android:textStyle="bold"
+       android:layout_marginStart="15dp"
+       android:layout_marginEnd="15dp"
+       android:padding="6dp"
+       />
+
+   <EditText
+       android:id="@+id/set_user_name"
+       android:layout_width="match_parent"
+       android:layout_height="@dimen/_45sdp"
+       android:layout_marginTop="@dimen/_10sdp"
+       android:layout_below="@+id/get_user_name"
+       android:inputType="textPersonName"
+       android:hint="Username"
+       android:textAlignment="center"
+       android:drawableStart="@drawable/ic_baseline_account_box_24"
+       android:textColor="@color/primary_text"
+       android:textStyle="bold"
+       android:background="@drawable/background_input_no_border"
+  android:layout_marginStart="15dp"
+       android:layout_marginEnd="15dp"
+       android:padding="6dp"
+ />
+   <EditText
+       android:id="@+id/set_profile_status"
+       android:layout_width="match_parent"
+       android:layout_height="@dimen/_45sdp"
+       android:layout_marginTop="@dimen/_10sdp"
+       android:layout_below="@+id/set_user_name"
+       android:inputType="textPersonName"
+       android:hint="Hey, i am available"
+       android:textAlignment="center"
+       android:drawableStart="@drawable/ic_baseline_edit_note_24"
+       android:textColor="@color/primary_text"
+       android:textStyle="bold"
+       android:background="@drawable/background_input_no_border"
+       android:layout_marginStart="15dp"
+       android:layout_marginEnd="15dp"
+       android:padding="6dp"
+       />
+   <EditText
+       android:id="@+id/set_profile_births"
+       android:layout_width="match_parent"
+       android:layout_height="@dimen/_45sdp"
+       android:layout_marginTop="@dimen/_10sdp"
+       android:layout_below="@+id/set_profile_status"
+       android:inputType="textPersonName"
+       android:hint="01/01/2022"
+       android:textAlignment="center"
+       android:drawableStart="@drawable/ic_baseline_calendar_month_24"
+       android:textColor="@color/primary_text"
+       android:textStyle="bold"
+       android:background="@drawable/background_input_no_border"
+       android:layout_marginStart="15dp"
+       android:layout_marginEnd="15dp"
+       android:padding="6dp"
+
+       />
+   <com.google.android.material.button.MaterialButton
+       android:id="@+id/updat_settings_button"
+       android:layout_width="match_parent"
+       android:layout_height="@dimen/_44sdp"
+       android:layout_below="@+id/set_profile_births"
+       android:layout_marginStart="15dp"
+       android:layout_marginTop="100dp"
+       android:layout_marginEnd="15dp"
+       android:background="@drawable/background_button"
+       android:inputType="textMultiLine"
+       android:padding="6dp"
+       android:text="Cập nhật"
+       android:textAlignment="center"
+       android:textAllCaps="false"
+       android:textColor="@color/background"
+       android:textSize="20sp"
+       android:textStyle="bold"
+
+       />
+
+
+</RelativeLayout>

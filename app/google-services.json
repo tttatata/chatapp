@@ -1,0 +1,85 @@
+{
+  "project_info": {
+    "project_number": "877423294296",
+    "firebase_url": "https://telechat-1707a-default-rtdb.firebaseio.com",
+    "project_id": "telechat-1707a",
+    "storage_bucket": "telechat-1707a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877423294296:android:b5a542d08eeb2674b7d72d",
+        "android_client_info": {
+          "package_name": "com.btsolutions.chatapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877423294296-cien54m814rp82db5toet6rnunp81s1s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.btsolutions.chatapp",
+            "certificate_hash": "5bae069a99fb71b90060bfca4ba5dcde48738619"
+          }
+        },
+        {
+          "client_id": "877423294296-tu4v6pj8vmlda4f2ii9fqt0rltoa637o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXdjb6CZhxVVMfd-qY7Q2WH1VnPerqdcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877423294296-tu4v6pj8vmlda4f2ii9fqt0rltoa637o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877423294296:android:e12d67e21525087fb7d72d",
+        "android_client_info": {
+          "package_name": "com.btsolutions.telechat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "877423294296-6rarvlg6j1e28b0q36cklhgqfma8qf09.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.btsolutions.telechat",
+            "certificate_hash": "5bae069a99fb71b90060bfca4ba5dcde48738619"
+          }
+        },
+        {
+          "client_id": "877423294296-tu4v6pj8vmlda4f2ii9fqt0rltoa637o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXdjb6CZhxVVMfd-qY7Q2WH1VnPerqdcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "877423294296-tu4v6pj8vmlda4f2ii9fqt0rltoa637o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
